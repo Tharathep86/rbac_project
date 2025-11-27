@@ -39,6 +39,13 @@ $users = $conn->query("SELECT username FROM users");
             Login
         </button>
     </form>
+
+    <!-- เพิ่มส่วนสร้างบัญชี -->
+    <p class="mt-4 text-center text-gray-600">
+        ไม่มีบัญชี? 
+        <a href="signup.php" class="text-blue-600 underline">สร้างตรงนี้</a>
+    </p>
+
 </div>
 
 </body>
